@@ -46549,6 +46549,26 @@
       "user": "nsifsa",
       "text": " [Собеседник отправил СТИКЕР]",
       "bot_reply": null
+    },
+    {
+      "ts": 1795977392.7417116,
+      "date_str": "29.11.2026",
+      "time_short": "21:36:32",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "sele_n1um",
+      "text": "Пон",
+      "bot_reply": null
+    },
+    {
+      "ts": 1795977471.1656358,
+      "date_str": "29.11.2026",
+      "time_short": "21:37:51",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "nsifsa",
+      "text": "пон как пончик или как понятно",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -47883,7 +47903,7 @@
     },
     "sele_n1um": {
       "profile": "Пока мало данных",
-      "msg_count": 983,
+      "msg_count": 984,
       "tolik_msg_count": 0,
       "user_id": 5623068183,
       "username": "sele_n1um",
@@ -48528,7 +48548,7 @@
     },
     "nsifsa": {
       "profile": "Пока мало данных",
-      "msg_count": 1176,
+      "msg_count": 1177,
       "tolik_msg_count": 3,
       "user_id": 8371997148,
       "username": "nsifsa",
