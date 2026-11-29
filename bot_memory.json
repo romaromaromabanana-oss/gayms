@@ -47399,6 +47399,16 @@
       "user": "eliisa51",
       "text": "Оценки занижать мб будет",
       "bot_reply": null
+    },
+    {
+      "ts": 1795938943.7555609,
+      "date_str": "29.11.2026",
+      "time_short": "10:55:43",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "imag3ryy",
+      "text": "Ахринеть так фактить где учили",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48890,7 +48900,7 @@
     },
     "imag3ryy": {
       "profile": "Пока мало данных",
-      "msg_count": 218,
+      "msg_count": 219,
       "tolik_msg_count": 0,
       "user_id": 5988561021,
       "username": "imag3ryy",
