@@ -47319,6 +47319,16 @@
       "user": "olflz",
       "text": "Кажется я какой-то новый лор пропустил",
       "bot_reply": null
+    },
+    {
+      "ts": 1795929460.130069,
+      "date_str": "29.11.2026",
+      "time_short": "08:17:40",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Infinitychim",
+      "text": "откуда ты деньги берешь",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -47741,7 +47751,7 @@
     },
     "Infinitychim": {
       "profile": "**ПСИХОЛОГИЧЕСКОЕ ДОСЬЕ ПОЛЬЗОВАТЕЛЯ**\n\n👤 **Основ",
-      "msg_count": 218,
+      "msg_count": 219,
       "user_id": 8478021420,
       "username": "Infinitychim",
       "first_name": "Korshin",
