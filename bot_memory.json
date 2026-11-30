@@ -49749,6 +49749,36 @@
       "user": "Maksim010227",
       "text": "Я мыл руки раствором гидроксида натрия",
       "bot_reply": null
+    },
+    {
+      "ts": 1796017681.8760316,
+      "date_str": "30.11.2026",
+      "time_short": "08:48:01",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "andoreniy",
+      "text": "чувак я в команде разработчиков состою его, тут дело в плагине непроверенном, который оказался стилером как мне кажется, не в клиенте дело",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796017749.8971243,
+      "date_str": "30.11.2026",
+      "time_short": "08:49:09",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "diplom_Vsosha",
+      "text": " [Собеседник отправил СТИКЕР]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796018212.8400013,
+      "date_str": "30.11.2026",
+      "time_short": "08:56:52",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Собеседник отправил ВИДЕОРОЛИК]",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -50701,7 +50731,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 453,
+      "msg_count": 454,
       "tolik_msg_count": 53,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
@@ -51742,7 +51772,7 @@
     },
     "diplom_Vsosha": {
       "profile": "Пока мало данных",
-      "msg_count": 87,
+      "msg_count": 88,
       "tolik_msg_count": 0,
       "user_id": 7445434016,
       "username": "diplom_Vsosha",
@@ -51881,7 +51911,7 @@
     },
     "andoreniy": {
       "profile": "Пока мало данных",
-      "msg_count": 56,
+      "msg_count": 57,
       "tolik_msg_count": 0,
       "user_id": 9131385273,
       "username": "andoreniy",
