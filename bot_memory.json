@@ -47949,12 +47949,122 @@
       "user": "Pistolass",
       "text": "Ну смилуйся",
       "bot_reply": null
+    },
+    {
+      "ts": 1796071986.4498372,
+      "date_str": "30.11.2026",
+      "time_short": "23:53:06",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Хз, мне 11 летние попадаются",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796071999.25376,
+      "date_str": "30.11.2026",
+      "time_short": "23:53:19",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Тоби, го огонек",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796072010.8636165,
+      "date_str": "30.11.2026",
+      "time_short": "23:53:30",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Он сдохнет",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796072055.6771655,
+      "date_str": "30.11.2026",
+      "time_short": "23:54:15",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Ты тоже\nОй",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796072100.090177,
+      "date_str": "30.11.2026",
+      "time_short": "23:55:00",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": " [Собеседник отправил ГИФКУ (GIF)]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796072106.8923585,
+      "date_str": "30.11.2026",
+      "time_short": "23:55:06",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Направо",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796072131.6999414,
+      "date_str": "30.11.2026",
+      "time_short": "23:55:31",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Налево",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796072153.306405,
+      "date_str": "30.11.2026",
+      "time_short": "23:55:53",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Поплачь",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796072164.9097543,
+      "date_str": "30.11.2026",
+      "time_short": "23:56:04",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Я чихнула, значит налево",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796072179.7145844,
+      "date_str": "30.11.2026",
+      "time_short": "23:56:19",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Ты первый",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796072196.5193484,
+      "date_str": "30.11.2026",
+      "time_short": "23:56:36",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Так чих означает возбуждение",
+      "bot_reply": null
     }
   ],
   "users": {
     "Belugahgfgh": {
       "profile": "️ Political/ironic joke: Shared a TG boost link saying \"Голосуйте За лукашенку\".\n            *",
-      "msg_count": 946,
+      "msg_count": 952,
       "user_id": 7457931005,
       "username": "Belugahgfgh",
       "first_name": "KruTOST",
@@ -47994,7 +48104,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1126,
+      "msg_count": 1131,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
