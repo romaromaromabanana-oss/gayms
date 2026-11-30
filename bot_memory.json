@@ -47179,6 +47179,26 @@
       "user": "Chernenikiy",
       "text": "Ну блин",
       "bot_reply": null
+    },
+    {
+      "ts": 1796038126.308171,
+      "date_str": "30.11.2026",
+      "time_short": "14:28:46",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "g4xhj1l",
+      "text": "Че за пиздец",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796038155.123331,
+      "date_str": "30.11.2026",
+      "time_short": "14:29:15",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "g4xhj1l",
+      "text": "12 листов и это только названия тем для сдачи зачеьа",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48157,7 +48177,7 @@
     },
     "g4xhj1l": {
       "profile": "Пока мало данных",
-      "msg_count": 132,
+      "msg_count": 134,
       "tolik_msg_count": 0,
       "user_id": 8218214954,
       "username": "g4xhj1l",
