@@ -49419,6 +49419,16 @@
       "user": "Maksim010227",
       "text": "#МяуМяуЯСтудентВолгу",
       "bot_reply": null
+    },
+    {
+      "ts": 1796007102.8689482,
+      "date_str": "30.11.2026",
+      "time_short": "05:51:42",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "andoreniy",
+      "text": "Привет смотри сделал свой канал по крутым плагинам для AyuGram и ExteraGram - @MeyozPlugins",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -51551,7 +51561,7 @@
     },
     "andoreniy": {
       "profile": "Пока мало данных",
-      "msg_count": 50,
+      "msg_count": 51,
       "tolik_msg_count": 0,
       "user_id": 9131385273,
       "username": "andoreniy",
