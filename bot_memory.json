@@ -49609,12 +49609,92 @@
       "user": "Negative Dream",
       "text": "Подходят лишь для ответки",
       "bot_reply": null
+    },
+    {
+      "ts": 1796015325.1247652,
+      "date_str": "30.11.2026",
+      "time_short": "08:08:45",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "andoreniy",
+      "text": "да пиздец",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796015351.5330386,
+      "date_str": "30.11.2026",
+      "time_short": "08:09:11",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "andoreniy",
+      "text": "всем контактам и во все чаты\nразослалось\nспиздили 3к звезд\nадминки угнали тгк",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796015357.5351317,
+      "date_str": "30.11.2026",
+      "time_short": "08:09:17",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "andoreniy",
+      "text": "один из них на 2к",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796015366.7388275,
+      "date_str": "30.11.2026",
+      "time_short": "08:09:26",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "andoreniy",
+      "text": "просто пиздец",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796015840.522216,
+      "date_str": "30.11.2026",
+      "time_short": "08:17:20",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Ебать уроды",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796015845.688567,
+      "date_str": "30.11.2026",
+      "time_short": "08:17:25",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "А как это так?",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796015860.8942082,
+      "date_str": "30.11.2026",
+      "time_short": "08:17:40",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Ну тут только если ты использовал ботов где надо вводить коды входа",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796015877.3004618,
+      "date_str": "30.11.2026",
+      "time_short": "08:17:57",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Или непроверенный клиент по типу ауграммп",
+      "bot_reply": null
     }
   ],
   "users": {
     "Belugahgfgh": {
       "profile": "️ Political/ironic joke: Shared a TG boost link saying \"Голосуйте За лукашенку\".\n            *",
-      "msg_count": 940,
+      "msg_count": 943,
       "user_id": 7457931005,
       "username": "Belugahgfgh",
       "first_name": "KruTOST",
@@ -49654,7 +49734,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1093,
+      "msg_count": 1094,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
@@ -51741,7 +51821,7 @@
     },
     "andoreniy": {
       "profile": "Пока мало данных",
-      "msg_count": 52,
+      "msg_count": 56,
       "tolik_msg_count": 0,
       "user_id": 9131385273,
       "username": "andoreniy",
