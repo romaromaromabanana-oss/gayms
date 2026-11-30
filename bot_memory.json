@@ -47719,6 +47719,16 @@
       "user": "Maksim010227",
       "text": " [Собеседник отправил ГИФКУ (GIF)]",
       "bot_reply": null
+    },
+    {
+      "ts": 1796045304.2567217,
+      "date_str": "30.11.2026",
+      "time_short": "16:28:24",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "grindhardee",
+      "text": "я справа",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48736,7 +48746,7 @@
     },
     "grindhardee": {
       "profile": "Пока мало данных",
-      "msg_count": 243,
+      "msg_count": 244,
       "tolik_msg_count": 0,
       "user_id": 1630995303,
       "username": "grindhardee",
