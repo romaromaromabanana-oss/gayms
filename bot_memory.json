@@ -48249,6 +48249,16 @@
       "user": "Channel_Bot",
       "text": "Го реакции",
       "bot_reply": null
+    },
+    {
+      "ts": 1796081952.968114,
+      "date_str": "01.12.2026",
+      "time_short": "02:39:12",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "chelovek2009fgh",
+      "text": " [Собеседник прикрепил ФОТО]",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49080,7 +49090,7 @@
     },
     "chelovek2009fgh": {
       "profile": "Пока мало данных",
-      "msg_count": 615,
+      "msg_count": 616,
       "user_id": 5373355809,
       "username": "chelovek2009fgh",
       "first_name": "⌬никотинамидадениндинуклеотидфосфат⌬",
