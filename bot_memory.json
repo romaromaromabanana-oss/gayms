@@ -45389,6 +45389,16 @@
       "user": "Channel_Bot",
       "text": "го реакции",
       "bot_reply": null
+    },
+    {
+      "ts": 1796057418.9159336,
+      "date_str": "30.11.2026",
+      "time_short": "19:50:18",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "MAlmazik",
+      "text": " [Собеседник прикрепил ФОТО]",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -47830,6 +47840,18 @@
         -1002626154604
       ],
       "topic_id": 28047
+    },
+    "MAlmazik": {
+      "profile": "Пока мало данных",
+      "msg_count": 1,
+      "tolik_msg_count": 0,
+      "user_id": 5862303724,
+      "username": "MAlmazik",
+      "first_name": "-",
+      "chats": [
+        -1002626154604
+      ],
+      "topic_id": 28560
     }
   },
   "ignored_users": {},
