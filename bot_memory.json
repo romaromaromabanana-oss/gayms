@@ -45289,6 +45289,26 @@
       "user": "Black_zont",
       "text": "сосите",
       "bot_reply": null
+    },
+    {
+      "ts": 1796023055.183831,
+      "date_str": "30.11.2026",
+      "time_short": "10:17:35",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Infinitychim",
+      "text": "Оно проснулось",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796023069.1883433,
+      "date_str": "30.11.2026",
+      "time_short": "10:17:49",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Black_zont",
+      "text": "@Andrey_Shevelkov дай админку",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -45711,7 +45731,7 @@
     },
     "Infinitychim": {
       "profile": "**ПСИХОЛОГИЧЕСКОЕ ДОСЬЕ ПОЛЬЗОВАТЕЛЯ**\n\n👤 **Основ",
-      "msg_count": 238,
+      "msg_count": 239,
       "user_id": 8478021420,
       "username": "Infinitychim",
       "first_name": "Korshin",
@@ -47720,7 +47740,7 @@
     },
     "Black_zont": {
       "profile": "Пока мало данных",
-      "msg_count": 1,
+      "msg_count": 2,
       "tolik_msg_count": 0,
       "user_id": 1636234308,
       "username": "Black_zont",
