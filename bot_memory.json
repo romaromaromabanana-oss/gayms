@@ -46819,6 +46819,26 @@
       "user": "nsifsa",
       "text": "6767 [Собеседник прикрепил ФОТО]",
       "bot_reply": null
+    },
+    {
+      "ts": 1796036828.5746427,
+      "date_str": "30.11.2026",
+      "time_short": "14:07:08",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "chelovek2009fgh",
+      "text": "А мне пожизненное",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796036855.389403,
+      "date_str": "30.11.2026",
+      "time_short": "14:07:35",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "chelovek2009fgh",
+      "text": "Дай тоже лайки",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -47650,7 +47670,7 @@
     },
     "chelovek2009fgh": {
       "profile": "Пока мало данных",
-      "msg_count": 513,
+      "msg_count": 515,
       "user_id": 5373355809,
       "username": "chelovek2009fgh",
       "first_name": "⌬никотинамидадениндинуклеотидфосфат⌬",
