@@ -48169,6 +48169,56 @@
       "user": "madsciencetist",
       "text": "Ну вот да\nДушные японские механики",
       "bot_reply": null
+    },
+    {
+      "ts": 1796165812.5424702,
+      "date_str": "02.12.2026",
+      "time_short": "01:56:52",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "imag3ryy",
+      "text": "Наконец я смогу отправить миллионное сообщение\nРаз\nДва",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796165819.3454585,
+      "date_str": "02.12.2026",
+      "time_short": "01:56:59",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "imag3ryy",
+      "text": "Ура",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796165930.984106,
+      "date_str": "02.12.2026",
+      "time_short": "01:58:50",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "imag3ryy",
+      "text": ".",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796165943.7893648,
+      "date_str": "02.12.2026",
+      "time_short": "01:59:03",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "imag3ryy",
+      "text": "Смысл\n.",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796165968.9979131,
+      "date_str": "02.12.2026",
+      "time_short": "01:59:28",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "imag3ryy",
+      "text": "А ой это нейронка чтоли",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49663,7 +49713,7 @@
     },
     "imag3ryy": {
       "profile": "Пока мало данных",
-      "msg_count": 257,
+      "msg_count": 262,
       "tolik_msg_count": 0,
       "user_id": 5988561021,
       "username": "imag3ryy",
