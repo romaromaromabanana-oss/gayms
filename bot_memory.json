@@ -47419,6 +47419,36 @@
       "user": "nsifsa",
       "text": "о это ж я",
       "bot_reply": null
+    },
+    {
+      "ts": 1796160579.5037398,
+      "date_str": "02.12.2026",
+      "time_short": "00:29:39",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "andoreniy",
+      "text": "Я плагинами для AyuGram и ExteraGram заниматься начал зацените - @NuclearPlugins",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796160628.719979,
+      "date_str": "02.12.2026",
+      "time_short": "00:30:28",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Слушай\nА последний плагин\nОн зачем",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796160643.925109,
+      "date_str": "02.12.2026",
+      "time_short": "00:30:43",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Ауга же даёт возможность смотреть удаленки и т.д",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48373,7 +48403,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 484,
+      "msg_count": 486,
       "tolik_msg_count": 53,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
@@ -49554,7 +49584,7 @@
     },
     "andoreniy": {
       "profile": "Пока мало данных",
-      "msg_count": 63,
+      "msg_count": 64,
       "tolik_msg_count": 0,
       "user_id": 9131385273,
       "username": "andoreniy",
