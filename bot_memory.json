@@ -49419,6 +49419,26 @@
       "user": "Chase_the_sunset",
       "text": " [Собеседник прикрепил ФОТО]",
       "bot_reply": null
+    },
+    {
+      "ts": 1796195890.3944914,
+      "date_str": "02.12.2026",
+      "time_short": "10:18:10",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "nsifsa",
+      "text": "Смотри кот",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796195905.59968,
+      "date_str": "02.12.2026",
+      "time_short": "10:18:25",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "nsifsa",
+      "text": "Ходите бота который будет кидать сюда котов?",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -51401,7 +51421,7 @@
     },
     "nsifsa": {
       "profile": "Пока мало данных",
-      "msg_count": 1463,
+      "msg_count": 1465,
       "tolik_msg_count": 6,
       "user_id": 8371997148,
       "username": "nsifsa",
