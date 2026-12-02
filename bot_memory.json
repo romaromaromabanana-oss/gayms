@@ -49569,6 +49569,16 @@
       "user": "alexmard",
       "text": " [Собеседник отправил ГИФКУ (GIF)]",
       "bot_reply": null
+    },
+    {
+      "ts": 1796201719.1058965,
+      "date_str": "02.12.2026",
+      "time_short": "11:55:19",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "sele_n1um",
+      "text": "Ура кот пристегнут",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -50906,7 +50916,7 @@
     },
     "sele_n1um": {
       "profile": "Пока мало данных",
-      "msg_count": 1102,
+      "msg_count": 1103,
       "tolik_msg_count": 0,
       "user_id": 5623068183,
       "username": "sele_n1um",
