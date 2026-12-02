@@ -48979,6 +48979,86 @@
       "user": "Chase_the_sunset",
       "text": " [Собеседник прикрепил ФОТО]",
       "bot_reply": null
+    },
+    {
+      "ts": 1796187322.3055944,
+      "date_str": "02.12.2026",
+      "time_short": "07:55:22",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "chelovek2009fgh",
+      "text": "Говори адрес",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187335.109332,
+      "date_str": "02.12.2026",
+      "time_short": "07:55:35",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "chelovek2009fgh",
+      "text": "Мы поездатые",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187518.3694456,
+      "date_str": "02.12.2026",
+      "time_short": "07:58:38",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Turtle_donii",
+      "text": "Такое неее, осуждаю",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187535.6062305,
+      "date_str": "02.12.2026",
+      "time_short": "07:58:55",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "sele_n1um",
+      "text": "@Andrey_Shevelkov это что за хуйня",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187540.7783997,
+      "date_str": "02.12.2026",
+      "time_short": "07:59:00",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "sele_n1um",
+      "text": "За то",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187547.1812499,
+      "date_str": "02.12.2026",
+      "time_short": "07:59:07",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "sele_n1um",
+      "text": "Подумай",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187554.3839498,
+      "date_str": "02.12.2026",
+      "time_short": "07:59:14",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "chelovek2009fgh",
+      "text": "К нему бежать?",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187568.3895066,
+      "date_str": "02.12.2026",
+      "time_short": "07:59:28",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "chelovek2009fgh",
+      "text": "/q",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49810,7 +49890,7 @@
     },
     "chelovek2009fgh": {
       "profile": "Пока мало данных",
-      "msg_count": 666,
+      "msg_count": 670,
       "user_id": 5373355809,
       "username": "chelovek2009fgh",
       "first_name": "⌬никотинамидадениндинуклеотидфосфат⌬",
@@ -50316,7 +50396,7 @@
     },
     "sele_n1um": {
       "profile": "Пока мало данных",
-      "msg_count": 1099,
+      "msg_count": 1102,
       "tolik_msg_count": 0,
       "user_id": 5623068183,
       "username": "sele_n1um",
@@ -51212,7 +51292,7 @@
     },
     "Turtle_donii": {
       "profile": "Пока мало данных",
-      "msg_count": 85,
+      "msg_count": 86,
       "tolik_msg_count": 0,
       "user_id": 7942662318,
       "username": "Turtle_donii",
