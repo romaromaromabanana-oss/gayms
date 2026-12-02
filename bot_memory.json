@@ -49059,6 +49059,86 @@
       "user": "chelovek2009fgh",
       "text": "/q",
       "bot_reply": null
+    },
+    {
+      "ts": 1796187784.8596284,
+      "date_str": "02.12.2026",
+      "time_short": "08:03:04",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Turtle_donii",
+      "text": "Когда тебя в последний раз дифференцировали?",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187799.6644132,
+      "date_str": "02.12.2026",
+      "time_short": "08:03:19",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Turtle_donii",
+      "text": "Бот херня",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187856.0834053,
+      "date_str": "02.12.2026",
+      "time_short": "08:04:16",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "chelovek2009fgh",
+      "text": "Один раз не пидорас",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187890.4937418,
+      "date_str": "02.12.2026",
+      "time_short": "08:04:50",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "chelovek2009fgh",
+      "text": "Как же много запятая решает",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796187902.097899,
+      "date_str": "02.12.2026",
+      "time_short": "08:05:02",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "chelovek2009fgh",
+      "text": " [Голосовое сообщение: \"зайпетае\"]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796188104.5612562,
+      "date_str": "02.12.2026",
+      "time_short": "08:08:24",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Turtle_donii",
+      "text": "Запятая рулит\nХотя",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796188110.1635861,
+      "date_str": "02.12.2026",
+      "time_short": "08:08:30",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Turtle_donii",
+      "text": "Интонация лучше",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796188116.5682788,
+      "date_str": "02.12.2026",
+      "time_short": "08:08:36",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Turtle_donii",
+      "text": "Как душа прикажет прочесть",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49890,7 +49970,7 @@
     },
     "chelovek2009fgh": {
       "profile": "Пока мало данных",
-      "msg_count": 670,
+      "msg_count": 673,
       "user_id": 5373355809,
       "username": "chelovek2009fgh",
       "first_name": "⌬никотинамидадениндинуклеотидфосфат⌬",
@@ -51292,7 +51372,7 @@
     },
     "Turtle_donii": {
       "profile": "Пока мало данных",
-      "msg_count": 86,
+      "msg_count": 91,
       "tolik_msg_count": 0,
       "user_id": 7942662318,
       "username": "Turtle_donii",
