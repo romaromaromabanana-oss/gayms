@@ -49809,6 +49809,26 @@
       "user": "alexmard",
       "text": "Fu BLYT kak my vspomnili eto",
       "bot_reply": null
+    },
+    {
+      "ts": 1796204811.330005,
+      "date_str": "02.12.2026",
+      "time_short": "12:46:51",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Turtle_donii",
+      "text": "Ахереть какие же они мрази",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796204821.733977,
+      "date_str": "02.12.2026",
+      "time_short": "12:47:01",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Turtle_donii",
+      "text": "Ебнуть БПЛА по зданию ркн ❤️",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -52042,7 +52062,7 @@
     },
     "Turtle_donii": {
       "profile": "Пока мало данных",
-      "msg_count": 105,
+      "msg_count": 107,
       "tolik_msg_count": 0,
       "user_id": 7942662318,
       "username": "Turtle_donii",
