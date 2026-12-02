@@ -49229,6 +49229,16 @@
       "user": "cr1972627",
       "text": " [Собеседник прикрепил ФОТО]",
       "bot_reply": null
+    },
+    {
+      "ts": 1796191696.2729,
+      "date_str": "02.12.2026",
+      "time_short": "09:08:16",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Glent_tag",
+      "text": "Насколько крут Пенкин?",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -50639,7 +50649,7 @@
     },
     "Glent_tag": {
       "profile": "Пока мало данных",
-      "msg_count": 47,
+      "msg_count": 48,
       "tolik_msg_count": 0,
       "user_id": 6155153225,
       "username": "Glent_tag",
