@@ -49289,6 +49289,86 @@
       "user": "alexmard",
       "text": "Пекин ахуенен",
       "bot_reply": null
+    },
+    {
+      "ts": 1796193203.9443219,
+      "date_str": "02.12.2026",
+      "time_short": "09:33:23",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "TheMeowk",
+      "text": "Ты там не был даже откуда инфа",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796193496.436187,
+      "date_str": "02.12.2026",
+      "time_short": "09:38:16",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Glent_tag",
+      "text": "Где",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796193514.442086,
+      "date_str": "02.12.2026",
+      "time_short": "09:38:34",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Glent_tag",
+      "text": "Так он в ютубе есть",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796193526.4462702,
+      "date_str": "02.12.2026",
+      "time_short": "09:38:46",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Glent_tag",
+      "text": "у меня все физики по пенкину учатся",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796193589.665964,
+      "date_str": "02.12.2026",
+      "time_short": "09:39:49",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "TheMeowk",
+      "text": "В Токио",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796193598.0689385,
+      "date_str": "02.12.2026",
+      "time_short": "09:39:58",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "TheMeowk",
+      "text": "В Пекине точнее",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796193608.8726113,
+      "date_str": "02.12.2026",
+      "time_short": "09:40:08",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "TheMeowk",
+      "text": "Ну одно и то же",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796193624.4777412,
+      "date_str": "02.12.2026",
+      "time_short": "09:40:24",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "Glent_tag",
+      "text": "Бля",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -50070,7 +50150,7 @@
     },
     "TheMeowk": {
       "profile": "Вот подробное психологическое и биографическое досье на пользователя **@TheMeowk**, составленное на основе данных его профиля и истории сообще",
-      "msg_count": 383,
+      "msg_count": 387,
       "user_id": 5964820589,
       "username": "TheMeowk",
       "first_name": "Мяук🍍🍍「ねこ」",
@@ -50699,7 +50779,7 @@
     },
     "Glent_tag": {
       "profile": "Пока мало данных",
-      "msg_count": 48,
+      "msg_count": 52,
       "tolik_msg_count": 0,
       "user_id": 6155153225,
       "username": "Glent_tag",
