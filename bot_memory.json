@@ -47169,6 +47169,36 @@
       "user": "Pistolass",
       "text": "Да",
       "bot_reply": null
+    },
+    {
+      "ts": 1796235724.3366904,
+      "date_str": "02.12.2026",
+      "time_short": "21:22:04",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Приятного аппетита",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796235735.5403676,
+      "date_str": "02.12.2026",
+      "time_short": "21:22:15",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "А чего он на руку положил",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796235742.3430912,
+      "date_str": "02.12.2026",
+      "time_short": "21:22:22",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Собеседник отправил ГИФКУ (GIF)]",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48123,7 +48153,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 517,
+      "msg_count": 520,
       "tolik_msg_count": 53,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
