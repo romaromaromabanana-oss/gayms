@@ -49139,6 +49139,16 @@
       "user": "Turtle_donii",
       "text": "Как душа прикажет прочесть",
       "bot_reply": null
+    },
+    {
+      "ts": 1796189415.1588867,
+      "date_str": "02.12.2026",
+      "time_short": "08:30:15",
+      "chat_id": -1002626154604,
+      "chat_title": "Группа «ФизХимМат чат»",
+      "user": "C0Cl2",
+      "text": "Темы слили или не ?",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49461,7 +49471,7 @@
     },
     "C0Cl2": {
       "profile": "Пока мало данных",
-      "msg_count": 201,
+      "msg_count": 202,
       "user_id": 1096109068,
       "username": "C0Cl2",
       "first_name": "Фосген",
