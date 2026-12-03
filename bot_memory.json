@@ -47699,6 +47699,16 @@
       "user": "Belugahgfgh",
       "text": "@ven3x21 у тебя же джемини про не слетел?",
       "bot_reply": null
+    },
+    {
+      "ts": 1796297950.8624706,
+      "date_str": "03.12.2026",
+      "time_short": "14:39:10",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "ven3x21",
+      "text": "Да",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48788,7 +48798,7 @@
     },
     "ven3x21": {
       "profile": "Пока мало данных",
-      "msg_count": 30,
+      "msg_count": 31,
       "tolik_msg_count": 1,
       "user_id": 8261871802,
       "username": "ven3x21",
