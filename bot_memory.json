@@ -47719,6 +47719,26 @@
       "user": "QuantumTheF0x",
       "text": "У кого есть гта онлайн\n?",
       "bot_reply": null
+    },
+    {
+      "ts": 1796307395.3128026,
+      "date_str": "03.12.2026",
+      "time_short": "17:16:35",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Собеседник прикрепил ФОТО]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796307422.1223612,
+      "date_str": "03.12.2026",
+      "time_short": "17:17:02",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "(это не про меня если что)",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48673,7 +48693,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 524,
+      "msg_count": 526,
       "tolik_msg_count": 53,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
