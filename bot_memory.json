@@ -48129,12 +48129,32 @@
       "user": "Pistolass",
       "text": "Гав",
       "bot_reply": null
+    },
+    {
+      "ts": 1796332110.368042,
+      "date_str": "04.12.2026",
+      "time_short": "00:08:30",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Мяуук",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796332152.781411,
+      "date_str": "04.12.2026",
+      "time_short": "00:09:12",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Нет\nГав",
+      "bot_reply": null
     }
   ],
   "users": {
     "Belugahgfgh": {
       "profile": "️ Political/ironic joke: Shared a TG boost link saying \"Голосуйте За лукашенку\".\n            *",
-      "msg_count": 1003,
+      "msg_count": 1004,
       "user_id": 7457931005,
       "username": "Belugahgfgh",
       "first_name": "KruTOST",
@@ -48174,7 +48194,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1306,
+      "msg_count": 1307,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
