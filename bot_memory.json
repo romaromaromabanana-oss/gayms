@@ -47349,6 +47349,16 @@
       "user": "AtVance",
       "text": " [Собеседник отправил СТИКЕР]",
       "bot_reply": null
+    },
+    {
+      "ts": 1796287748.1668048,
+      "date_str": "03.12.2026",
+      "time_short": "11:49:08",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Голосовое сообщение: \"Нет. Нет. Ну, даже вот закинь мне там 5 млн баксов. Нет.\"]",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48303,7 +48313,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 522,
+      "msg_count": 523,
       "tolik_msg_count": 53,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
