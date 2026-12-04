@@ -48479,6 +48479,66 @@
       "user": "Pistolass",
       "text": "Я не понимаю твой язык",
       "bot_reply": null
+    },
+    {
+      "ts": 1796387483.1714656,
+      "date_str": "04.12.2026",
+      "time_short": "15:31:23",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Фыр фыр",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796387505.578697,
+      "date_str": "04.12.2026",
+      "time_short": "15:31:45",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Гав гав",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796387534.7877913,
+      "date_str": "04.12.2026",
+      "time_short": "15:32:14",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Голосовое сообщение: \"55\"]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796387544.3909798,
+      "date_str": "04.12.2026",
+      "time_short": "15:32:24",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Собеседник отправил ВИДЕОРОЛИК]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796387595.606442,
+      "date_str": "04.12.2026",
+      "time_short": "15:33:15",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": " [Собеседник отправил ГИФКУ (GIF)]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796387606.8099346,
+      "date_str": "04.12.2026",
+      "time_short": "15:33:26",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Собеседник отправил ГИФКУ (GIF)]",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48524,7 +48584,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1322,
+      "msg_count": 1324,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
@@ -49433,7 +49493,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 549,
+      "msg_count": 553,
       "tolik_msg_count": 55,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
