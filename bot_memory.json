@@ -48379,6 +48379,16 @@
       "user": "Belugahgfgh",
       "text": "Так у тебя уже есть",
       "bot_reply": null
+    },
+    {
+      "ts": 1796373905.453659,
+      "date_str": "04.12.2026",
+      "time_short": "11:45:05",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Это не то",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48424,7 +48434,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1317,
+      "msg_count": 1318,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
