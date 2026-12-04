@@ -48399,6 +48399,26 @@
       "user": "Belugahgfgh",
       "text": "Мяу\nМоя статья",
       "bot_reply": null
+    },
+    {
+      "ts": 1796382125.9776096,
+      "date_str": "04.12.2026",
+      "time_short": "14:02:05",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Моя статья",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796382142.3830674,
+      "date_str": "04.12.2026",
+      "time_short": "14:02:22",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Самозанятый",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49353,7 +49373,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 547,
+      "msg_count": 549,
       "tolik_msg_count": 55,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
