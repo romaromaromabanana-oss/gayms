@@ -49029,6 +49029,26 @@
       "user": "AtVance",
       "text": "Уэ",
       "bot_reply": null
+    },
+    {
+      "ts": 1796544324.2584848,
+      "date_str": "06.12.2026",
+      "time_short": "11:05:24",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Он старше тебя",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796544329.8603969,
+      "date_str": "06.12.2026",
+      "time_short": "11:05:29",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Загружается... ⌛",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49983,7 +50003,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 556,
+      "msg_count": 558,
       "tolik_msg_count": 55,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
