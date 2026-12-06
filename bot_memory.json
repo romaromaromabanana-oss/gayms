@@ -48729,6 +48729,46 @@
       "user": "MiliKotikAbormotik",
       "text": "хаха",
       "bot_reply": null
+    },
+    {
+      "ts": 1796541396.972168,
+      "date_str": "06.12.2026",
+      "time_short": "10:16:36",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Вот они, ваши волки [Собеседник отправил ВИДЕОРОЛИК]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796541470.593103,
+      "date_str": "06.12.2026",
+      "time_short": "10:17:50",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Голосовое сообщение: \"Всё, фу, есть. Ну он только для меня.\"]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796541901.9227517,
+      "date_str": "06.12.2026",
+      "time_short": "10:25:01",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Огооо",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796541907.524649,
+      "date_str": "06.12.2026",
+      "time_short": "10:25:07",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Вот это малой даёт",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48774,7 +48814,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1334,
+      "msg_count": 1336,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
@@ -49683,7 +49723,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 554,
+      "msg_count": 556,
       "tolik_msg_count": 55,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
