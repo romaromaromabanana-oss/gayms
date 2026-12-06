@@ -49579,12 +49579,112 @@
       "user": "finny1945",
       "text": "О би-2",
       "bot_reply": null
+    },
+    {
+      "ts": 1796570846.5397127,
+      "date_str": "06.12.2026",
+      "time_short": "18:27:26",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Ага",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796570862.9452806,
+      "date_str": "06.12.2026",
+      "time_short": "18:27:42",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Я тоже би",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796570912.9625683,
+      "date_str": "06.12.2026",
+      "time_short": "18:28:32",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Не\nТы лесбиянка",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796571175.8441777,
+      "date_str": "06.12.2026",
+      "time_short": "18:32:55",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "А точно\nПростите",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796571270.6734352,
+      "date_str": "06.12.2026",
+      "time_short": "18:34:30",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Мой фурри вид 🐱 Хорёк 🐱",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796571278.276052,
+      "date_str": "06.12.2026",
+      "time_short": "18:34:38",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "🦊 Лисичка для 🦊𓃦𓆩QuantumFox𓆪𓃢🦊:",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796571290.6801708,
+      "date_str": "06.12.2026",
+      "time_short": "18:34:50",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "🦊 Лисичка для 🦊𓃦𓆩QuantumFox𓆪𓃢🦊:",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796571298.6829436,
+      "date_str": "06.12.2026",
+      "time_short": "18:34:58",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Я в раб",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796571311.8872917,
+      "date_str": "06.12.2026",
+      "time_short": "18:35:11",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Собеседник отправил СТИКЕР]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796571345.8979626,
+      "date_str": "06.12.2026",
+      "time_short": "18:35:45",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Лах",
+      "bot_reply": null
     }
   ],
   "users": {
     "Belugahgfgh": {
       "profile": "️ Political/ironic joke: Shared a TG boost link saying \"Голосуйте За лукашенку\".\n            *",
-      "msg_count": 1027,
+      "msg_count": 1029,
       "user_id": 7457931005,
       "username": "Belugahgfgh",
       "first_name": "KruTOST",
@@ -49624,7 +49724,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1363,
+      "msg_count": 1365,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
@@ -50533,7 +50633,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 561,
+      "msg_count": 567,
       "tolik_msg_count": 55,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
