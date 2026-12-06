@@ -49139,6 +49139,26 @@
       "user": "Belugahgfgh",
       "text": "🦊 Лисичка для KruTOST:",
       "bot_reply": null
+    },
+    {
+      "ts": 1796549657.557625,
+      "date_str": "06.12.2026",
+      "time_short": "12:34:17",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Почему волков нет\nАло",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796549671.9635737,
+      "date_str": "06.12.2026",
+      "time_short": "12:34:31",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Мой фурри вид 🦈 Акулка 🦈\nНу ладно",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49184,7 +49204,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1349,
+      "msg_count": 1351,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
