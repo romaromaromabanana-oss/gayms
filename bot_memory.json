@@ -49789,6 +49789,36 @@
       "user": "YEEEEEAAAH",
       "text": "Нет",
       "bot_reply": null
+    },
+    {
+      "ts": 1796650091.0827785,
+      "date_str": "07.12.2026",
+      "time_short": "16:28:11",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Да",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796650155.106525,
+      "date_str": "07.12.2026",
+      "time_short": "16:29:15",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Моя статья",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796650183.1156402,
+      "date_str": "07.12.2026",
+      "time_short": "16:29:43",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Ужас",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49834,7 +49864,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1371,
+      "msg_count": 1373,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
@@ -50743,7 +50773,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 567,
+      "msg_count": 568,
       "tolik_msg_count": 55,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
