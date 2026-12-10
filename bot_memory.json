@@ -46059,6 +46059,26 @@
       "user": "AtVance",
       "text": "А я видел из драгоценных камней",
       "bot_reply": null
+    },
+    {
+      "ts": 1796923899.3545864,
+      "date_str": "10.12.2026",
+      "time_short": "20:31:39",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Он уже у тебя в попе?",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796924193.4500375,
+      "date_str": "10.12.2026",
+      "time_short": "20:36:33",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Скинь фулл аву\n [Собеседник отправил СТИКЕР]",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -46104,7 +46124,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1424,
+      "msg_count": 1425,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
@@ -47013,7 +47033,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 583,
+      "msg_count": 584,
       "tolik_msg_count": 55,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
