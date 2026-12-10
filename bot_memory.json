@@ -46339,6 +46339,16 @@
       "user": "YEEEEEAAAH",
       "text": "Иишны, милы фуре паказывае лапку скачац анлайн",
       "bot_reply": null
+    },
+    {
+      "ts": 1796940782.3805652,
+      "date_str": "11.12.2026",
+      "time_short": "01:13:02",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Sergoniy",
+      "text": "Бесплатно и без смс регистрации",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -46575,7 +46585,7 @@
     },
     "Sergoniy": {
       "profile": "Пока мало данных",
-      "msg_count": 7,
+      "msg_count": 8,
       "user_id": 5197040940,
       "username": "Sergoniy",
       "first_name": "Serjoniy☕ 🇧🇾",
