@@ -45949,12 +45949,52 @@
       "user": "Belugahgfgh",
       "text": "У гурлени ава не эта, значит что...",
       "bot_reply": null
+    },
+    {
+      "ts": 1796922073.9600015,
+      "date_str": "10.12.2026",
+      "time_short": "20:01:13",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "А",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796922089.5655653,
+      "date_str": "10.12.2026",
+      "time_short": "20:01:29",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Ничего не было",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796922091.166395,
+      "date_str": "10.12.2026",
+      "time_short": "20:01:31",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Ты давай тут это самое",
+      "bot_reply": null
+    },
+    {
+      "ts": 1796922097.9686508,
+      "date_str": "10.12.2026",
+      "time_short": "20:01:37",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Мужа моего не трогай",
+      "bot_reply": null
     }
   ],
   "users": {
     "Belugahgfgh": {
       "profile": "️ Political/ironic joke: Shared a TG boost link saying \"Голосуйте За лукашенку\".\n            *",
-      "msg_count": 1040,
+      "msg_count": 1042,
       "user_id": 7457931005,
       "username": "Belugahgfgh",
       "first_name": "KruTOST",
@@ -45994,7 +46034,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1420,
+      "msg_count": 1422,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
