@@ -47929,12 +47929,72 @@
       "user": "Pistolass",
       "text": "Мои",
       "bot_reply": null
+    },
+    {
+      "ts": 1797028453.1437676,
+      "date_str": "12.12.2026",
+      "time_short": "01:34:13",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "https://vt.tiktok.com/ZSGjCW3wt/\n@AtVance",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797028464.7485917,
+      "date_str": "12.12.2026",
+      "time_short": "01:34:24",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Вирусы",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797028487.1557808,
+      "date_str": "12.12.2026",
+      "time_short": "01:34:47",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Коронавирус ты",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797028507.563964,
+      "date_str": "12.12.2026",
+      "time_short": "01:35:07",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Я болела, мне не понравилось",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797028560.3816686,
+      "date_str": "12.12.2026",
+      "time_short": "01:36:00",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Мне тоже не очень",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797028571.585633,
+      "date_str": "12.12.2026",
+      "time_short": "01:36:11",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Погладить",
+      "bot_reply": null
     }
   ],
   "users": {
     "Belugahgfgh": {
       "profile": "️ Political/ironic joke: Shared a TG boost link saying \"Голосуйте За лукашенку\".\n            *",
-      "msg_count": 1051,
+      "msg_count": 1054,
       "user_id": 7457931005,
       "username": "Belugahgfgh",
       "first_name": "KruTOST",
@@ -47974,7 +48034,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1493,
+      "msg_count": 1496,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
