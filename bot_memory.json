@@ -47029,6 +47029,16 @@
       "user": "Pistolass",
       "text": "Скучна",
       "bot_reply": null
+    },
+    {
+      "ts": 1797009701.3180275,
+      "date_str": "11.12.2026",
+      "time_short": "20:21:41",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Ну засмущали... [Собеседник прикрепил ФОТО]",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -47983,7 +47993,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 599,
+      "msg_count": 600,
       "tolik_msg_count": 55,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
