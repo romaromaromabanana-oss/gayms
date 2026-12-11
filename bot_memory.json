@@ -47919,6 +47919,16 @@
       "user": "AikoAppleAlley",
       "text": "Бубновые \nЧервовые",
       "bot_reply": null
+    },
+    {
+      "ts": 1797026223.6280499,
+      "date_str": "12.12.2026",
+      "time_short": "00:57:03",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Мои",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -47964,7 +47974,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1492,
+      "msg_count": 1493,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
