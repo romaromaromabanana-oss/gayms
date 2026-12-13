@@ -50691,9 +50691,11 @@
       "bio": "🦊 Канал с котиками->http://T.me/KHB_HUB",
       "chats": [
         -1002373626230,
-        5975030677
+        5975030677,
+        -1002397620095
       ],
-      "topic_id": 3741
+      "topic_id": 3741,
+      "custom_title": "Лис Админс"
     },
     "Boblomy": {
       "profile": "Пока мало данных",
@@ -52245,6 +52247,56 @@
         7703730324
       ],
       "topic_id": 31994
+    },
+    "Vovan_Vladimiron": {
+      "profile": "Пока мало данных",
+      "msg_count": 0,
+      "tolik_msg_count": 0,
+      "user_id": 5431700520,
+      "username": "Vovan_Vladimiron",
+      "first_name": "Vovan_Vladimiron",
+      "custom_title": "Вова Микрозаймы",
+      "chats": [
+        -1002397620095
+      ]
+    },
+    "Matvey323737": {
+      "profile": "Пока мало данных",
+      "msg_count": 0,
+      "tolik_msg_count": 0,
+      "user_id": 6934977592,
+      "username": "Matvey323737",
+      "first_name": "M.Matveyy",
+      "custom_title": "Мент легавый",
+      "chats": [
+        -1002397620095
+      ]
+    },
+    "Susl1kc": {
+      "profile": "Пока мало данных",
+      "msg_count": 0,
+      "tolik_msg_count": 0,
+      "user_id": 5749612118,
+      "username": "Susl1kc",
+      "first_name": "Серый",
+      "bio": "2+2>5😎",
+      "chats": [
+        -1002397620095
+      ]
+    },
+    "Sabelnikov46": {
+      "profile": "Пока мало данных",
+      "msg_count": 0,
+      "tolik_msg_count": 0,
+      "user_id": 7542690705,
+      "username": "Sabelnikov46",
+      "first_name": "Андрей",
+      "last_name": "Сабельников 🇷🇺",
+      "custom_title": "ZZZZZOVПАТРИОТ",
+      "bio": "🧡🤍¡Hala Madrid!🤍🧡",
+      "chats": [
+        -1002397620095
+      ]
     }
   },
   "ignored_users": {},
