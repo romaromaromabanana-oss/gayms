@@ -49179,6 +49179,76 @@
       "user": "dasman7",
       "text": "Держи лисичку в стакане [Собеседник прикрепил ФОТО]",
       "bot_reply": null
+    },
+    {
+      "ts": 1797153385.9480596,
+      "date_str": "13.12.2026",
+      "time_short": "12:16:25",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "А чего не в смитане",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797153404.7544062,
+      "date_str": "13.12.2026",
+      "time_short": "12:16:44",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Собеседник прикрепил ФОТО]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797153461.1756895,
+      "date_str": "13.12.2026",
+      "time_short": "12:17:41",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Собеседник прикрепил ФОТО]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797153586.8189695,
+      "date_str": "13.12.2026",
+      "time_short": "12:19:46",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Моя статья",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797153593.6216204,
+      "date_str": "13.12.2026",
+      "time_short": "12:19:53",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Предсказание для @Pistolass:\n\nСегодня отличный день, чтобы ничего не делать. У тебя это всегда хорошо получается.",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797153647.6404693,
+      "date_str": "13.12.2026",
+      "time_short": "12:20:47",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": "Моя статья",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797153659.6452508,
+      "date_str": "13.12.2026",
+      "time_short": "12:20:59",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "QuantumTheF0x",
+      "text": " [Собеседник прикрепил ФОТО]",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49224,7 +49294,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1533,
+      "msg_count": 1535,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
@@ -50133,7 +50203,7 @@
     },
     "QuantumTheF0x": {
       "profile": "cadet/military school setting).\n        *   Teases someone about being small (\"Маленькая\", \"Сколько тебе годиков",
-      "msg_count": 623,
+      "msg_count": 628,
       "tolik_msg_count": 55,
       "user_id": 5975030677,
       "username": "QuantumTheF0x",
