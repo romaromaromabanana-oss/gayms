@@ -46169,6 +46169,16 @@
       "user": "QuantumTheF0x",
       "text": "Толя\n [Собеседник отправил СТИКЕР]",
       "bot_reply": "ахах, ну чего ты опять завис, коннор) процессор от таких экзистенциальных вопросов про лисов совсем перегрелся?"
+    },
+    {
+      "ts": 1797263989.3182185,
+      "date_str": "14.12.2026",
+      "time_short": "18:59:49",
+      "chat_id": 1372167479,
+      "chat_title": "ЛС",
+      "user": "EvgenijTheCat",
+      "text": "/start",
+      "bot_reply": "ку, ну здарова. чего хотел?"
     }
   ],
   "users": {
@@ -48775,6 +48785,19 @@
       "chats": [
         -1002373626230
       ]
+    },
+    "EvgenijTheCat": {
+      "profile": "Пока мало данных",
+      "msg_count": 1,
+      "tolik_msg_count": 1,
+      "user_id": 1372167479,
+      "username": "EvgenijTheCat",
+      "first_name": "Евгений",
+      "bio": "Hello, hello, Juliet",
+      "chats": [
+        1372167479
+      ],
+      "topic_id": 32320
     }
   },
   "ignored_users": {},
