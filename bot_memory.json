@@ -49789,6 +49789,16 @@
       "user": "Furryfunboy",
       "text": " [Собеседник отправил СТИКЕР]",
       "bot_reply": null
+    },
+    {
+      "ts": 1797251071.9301744,
+      "date_str": "14.12.2026",
+      "time_short": "15:24:31",
+      "chat_id": -1002397620095,
+      "chat_title": "Группа «😈.::Grove Street::.😈»",
+      "user": "Matvey323737",
+      "text": "Нахера добавили опять блять",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -52324,7 +52334,7 @@
     },
     "Matvey323737": {
       "profile": "Пока мало данных",
-      "msg_count": 0,
+      "msg_count": 1,
       "tolik_msg_count": 0,
       "user_id": 6934977592,
       "username": "Matvey323737",
@@ -52332,7 +52342,8 @@
       "custom_title": "Мент легавый",
       "chats": [
         -1002397620095
-      ]
+      ],
+      "topic_id": 32182
     },
     "Susl1kc": {
       "profile": "Пока мало данных",
@@ -52356,6 +52367,30 @@
       "last_name": "Сабельников 🇷🇺",
       "custom_title": "ZZZZZOVПАТРИОТ",
       "bio": "🧡🤍¡Hala Madrid!🤍🧡",
+      "chats": [
+        -1002397620095
+      ]
+    },
+    "Ak1raYoshikage": {
+      "profile": "Пока мало данных",
+      "msg_count": 0,
+      "tolik_msg_count": 0,
+      "user_id": 8350139539,
+      "username": "Ak1raYoshikage",
+      "first_name": "Soup Goodman",
+      "custom_title": "Пчёла",
+      "bio": "о себе",
+      "chats": [
+        -1002397620095
+      ]
+    },
+    "ZhirinovskyRobot": {
+      "profile": "Пока мало данных",
+      "msg_count": 0,
+      "tolik_msg_count": 0,
+      "user_id": 7993556376,
+      "username": "ZhirinovskyRobot",
+      "first_name": "Владимир Жириновский",
       "chats": [
         -1002397620095
       ]
