@@ -47109,6 +47109,36 @@
       "user": "Mrfrunzel",
       "text": "А вот моя ёлка [Собеседник прикрепил ФОТО]",
       "bot_reply": null
+    },
+    {
+      "ts": 1797328031.8063416,
+      "date_str": "15.12.2026",
+      "time_short": "12:47:11",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Mrfrunzel",
+      "text": "Вот ещё [Собеседник прикрепил ФОТО]",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797328127.4350848,
+      "date_str": "15.12.2026",
+      "time_short": "12:48:47",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "hto_i_taki",
+      "text": "результаты\n1 место: @Belugahgfgh",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797328419.9211128,
+      "date_str": "15.12.2026",
+      "time_short": "12:53:39",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "hto_i_taki",
+      "text": "дать 300 @Belugahgfgh\nты ещё и 3-е место забрал",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -47358,7 +47388,7 @@
     },
     "hto_i_taki": {
       "profile": "Пока мало данных",
-      "msg_count": 66,
+      "msg_count": 68,
       "user_id": 844673891,
       "username": "hto_i_taki",
       "first_name": "꧁ঔৣ◦°˚°◦.◇──⃝─⃝⃝⃝⃝──🇾‌🇦‌🇬‌🇦‌🇲‌🇮‌──⃝─⃝⃝⃝⃝──◇.◦°˚°◦ঔৣ꧂",
@@ -49745,7 +49775,7 @@
     },
     "Mrfrunzel": {
       "profile": "Пока мало данных",
-      "msg_count": 17,
+      "msg_count": 18,
       "tolik_msg_count": 0,
       "user_id": 7876633165,
       "username": "Mrfrunzel",
