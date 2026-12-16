@@ -47339,6 +47339,36 @@
       "user": "AtVance",
       "text": "Баланс",
       "bot_reply": null
+    },
+    {
+      "ts": 1797405647.4145596,
+      "date_str": "16.12.2026",
+      "time_short": "10:20:47",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Mrfrunzel",
+      "text": "продать 1 а за 50",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797405663.0210788,
+      "date_str": "16.12.2026",
+      "time_short": "10:21:03",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Mrfrunzel",
+      "text": "рынок",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797405759.8585308,
+      "date_str": "16.12.2026",
+      "time_short": "10:22:39",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Mrfrunzel",
+      "text": "как убрать объявление ?",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -49975,7 +50005,7 @@
     },
     "Mrfrunzel": {
       "profile": "Пока мало данных",
-      "msg_count": 20,
+      "msg_count": 23,
       "tolik_msg_count": 0,
       "user_id": 7876633165,
       "username": "Mrfrunzel",
