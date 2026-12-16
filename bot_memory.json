@@ -47489,6 +47489,16 @@
       "user": "Mrfrunzel",
       "text": " [Собеседник отправил СТИКЕР]",
       "bot_reply": null
+    },
+    {
+      "ts": 1797415145.2398674,
+      "date_str": "16.12.2026",
+      "time_short": "12:59:05",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Mrfrunzel",
+      "text": "Баланс",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -50125,7 +50135,7 @@
     },
     "Mrfrunzel": {
       "profile": "Пока мало данных",
-      "msg_count": 27,
+      "msg_count": 28,
       "tolik_msg_count": 0,
       "user_id": 7876633165,
       "username": "Mrfrunzel",
