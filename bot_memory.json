@@ -48109,6 +48109,36 @@
       "user": "Belugahgfgh",
       "text": ")",
       "bot_reply": null
+    },
+    {
+      "ts": 1797494510.5139568,
+      "date_str": "17.12.2026",
+      "time_short": "11:01:50",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Mrfrunzel",
+      "text": "Хочу печенек",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797494522.9198325,
+      "date_str": "17.12.2026",
+      "time_short": "11:02:02",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Mrfrunzel",
+      "text": "Баланс",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797494534.5241594,
+      "date_str": "17.12.2026",
+      "time_short": "11:02:14",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Mrfrunzel",
+      "text": "Рынок",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -50745,7 +50775,7 @@
     },
     "Mrfrunzel": {
       "profile": "Пока мало данных",
-      "msg_count": 29,
+      "msg_count": 32,
       "tolik_msg_count": 0,
       "user_id": 7876633165,
       "username": "Mrfrunzel",
