@@ -48229,6 +48229,16 @@
       "user": "QuantumTheF0x",
       "text": " [Собеседник отправил ГИФКУ (GIF)]",
       "bot_reply": null
+    },
+    {
+      "ts": 1797516338.7208757,
+      "date_str": "17.12.2026",
+      "time_short": "17:05:38",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "И как?",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48274,7 +48284,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1601,
+      "msg_count": 1602,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
