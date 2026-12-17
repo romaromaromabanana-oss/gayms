@@ -48139,6 +48139,16 @@
       "user": "Mrfrunzel",
       "text": "Рынок",
       "bot_reply": null
+    },
+    {
+      "ts": 1797498637.4817765,
+      "date_str": "17.12.2026",
+      "time_short": "12:10:37",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Pistolass",
+      "text": "Понюхать",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48184,7 +48194,7 @@
     },
     "Pistolass": {
       "profile": "Вот обновленное, подробное и структурированное досье на пользователя **@Pistolass** на основе сохраненной",
-      "msg_count": 1597,
+      "msg_count": 1598,
       "user_id": 5137761946,
       "username": "Pistolass",
       "first_name": "Тоби Маркарян",
