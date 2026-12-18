@@ -48679,6 +48679,36 @@
       "user": "Mrfrunzel",
       "text": "Баланс",
       "bot_reply": null
+    },
+    {
+      "ts": 1797588784.5866354,
+      "date_str": "18.12.2026",
+      "time_short": "13:13:04",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "hto_i_taki",
+      "text": "осталось 5 печенек до 5-го уровня",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797588797.3903284,
+      "date_str": "18.12.2026",
+      "time_short": "13:13:17",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "hto_i_taki",
+      "text": "ещё можно покупать на рынке дешёвые ресурсы и продавать по продаже",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797589248.3129299,
+      "date_str": "18.12.2026",
+      "time_short": "13:20:48",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Mrfrunzel",
+      "text": "Ага\nРынок",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -48928,7 +48958,7 @@
     },
     "hto_i_taki": {
       "profile": "Пока мало данных",
-      "msg_count": 105,
+      "msg_count": 107,
       "user_id": 844673891,
       "username": "hto_i_taki",
       "first_name": "꧁ঔৣ◦°˚°◦.◇──⃝─⃝⃝⃝⃝──🇾‌🇦‌🇬‌🇦‌🇲‌🇮‌──⃝─⃝⃝⃝⃝──◇.◦°˚°◦ঔৣ꧂",
@@ -51316,7 +51346,7 @@
     },
     "Mrfrunzel": {
       "profile": "Пока мало данных",
-      "msg_count": 39,
+      "msg_count": 40,
       "tolik_msg_count": 0,
       "user_id": 7876633165,
       "username": "Mrfrunzel",
