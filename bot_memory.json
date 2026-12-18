@@ -49359,6 +49359,36 @@
       "user": "Pistolass",
       "text": "Любишь просрочку кушать из мусорок",
       "bot_reply": null
+    },
+    {
+      "ts": 1797615533.9937787,
+      "date_str": "18.12.2026",
+      "time_short": "20:38:53",
+      "chat_id": -1002397620095,
+      "chat_title": "Группа «😈.::Grove Street::.😈»",
+      "user": "Sabelnikov46",
+      "text": "Фкарта",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797615561.6031432,
+      "date_str": "18.12.2026",
+      "time_short": "20:39:21",
+      "chat_id": -1002397620095,
+      "chat_title": "Группа «😈.::Grove Street::.😈»",
+      "user": "Sabelnikov46",
+      "text": "Фкарта",
+      "bot_reply": null
+    },
+    {
+      "ts": 1797615575.2079926,
+      "date_str": "18.12.2026",
+      "time_short": "20:39:35",
+      "chat_id": -1002397620095,
+      "chat_title": "Группа «😈.::Grove Street::.😈»",
+      "user": "Sabelnikov46",
+      "text": " [Собеседник отправил СТИКЕР]",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -51919,7 +51949,7 @@
     },
     "Sabelnikov46": {
       "profile": "Пока мало данных",
-      "msg_count": 1,
+      "msg_count": 4,
       "tolik_msg_count": 0,
       "user_id": 7542690705,
       "username": "Sabelnikov46",
@@ -52005,6 +52035,17 @@
         -1002373626230
       ],
       "topic_id": 32376
+    },
+    "F_CardBot": {
+      "profile": "Пока мало данных",
+      "msg_count": 0,
+      "tolik_msg_count": 0,
+      "user_id": 7722092961,
+      "username": "F_CardBot",
+      "first_name": "FootCard ⚽️",
+      "chats": [
+        -1002397620095
+      ]
     }
   },
   "ignored_users": {},
