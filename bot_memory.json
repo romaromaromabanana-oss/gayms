@@ -48669,6 +48669,16 @@
       "user": "Belugahgfgh",
       "text": "Я с ним играл кстати, он просто слишком хороший",
       "bot_reply": null
+    },
+    {
+      "ts": 1797587843.1093988,
+      "date_str": "18.12.2026",
+      "time_short": "12:57:23",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Mrfrunzel",
+      "text": "Баланс",
+      "bot_reply": null
     }
   ],
   "users": {
@@ -51306,7 +51316,7 @@
     },
     "Mrfrunzel": {
       "profile": "Пока мало данных",
-      "msg_count": 38,
+      "msg_count": 39,
       "tolik_msg_count": 0,
       "user_id": 7876633165,
       "username": "Mrfrunzel",
