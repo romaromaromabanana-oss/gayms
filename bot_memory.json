@@ -49389,12 +49389,22 @@
       "user": "Sabelnikov46",
       "text": " [Собеседник отправил СТИКЕР]",
       "bot_reply": null
+    },
+    {
+      "ts": 1797665656.514953,
+      "date_str": "19.12.2026",
+      "time_short": "10:34:16",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Доброе утро",
+      "bot_reply": null
     }
   ],
   "users": {
     "Belugahgfgh": {
       "profile": "️ Political/ironic joke: Shared a TG boost link saying \"Голосуйте За лукашенку\".\n            *",
-      "msg_count": 1148,
+      "msg_count": 1149,
       "user_id": 7457931005,
       "username": "Belugahgfgh",
       "first_name": "KruTOST",
