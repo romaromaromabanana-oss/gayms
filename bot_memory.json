@@ -45009,12 +45009,22 @@
       "user": "dasman7",
       "text": "Я снова вне дома(",
       "bot_reply": null
+    },
+    {
+      "ts": 1797695426.809088,
+      "date_str": "19.12.2026",
+      "time_short": "18:50:26",
+      "chat_id": -1002373626230,
+      "chat_title": "Группа «Фурри Минск сообщество»",
+      "user": "Belugahgfgh",
+      "text": "Да ппц",
+      "bot_reply": null
     }
   ],
   "users": {
     "Belugahgfgh": {
       "profile": "️ Political/ironic joke: Shared a TG boost link saying \"Голосуйте За лукашенку\".\n            *",
-      "msg_count": 1152,
+      "msg_count": 1153,
       "user_id": 7457931005,
       "username": "Belugahgfgh",
       "first_name": "KruTOST",
